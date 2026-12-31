@@ -5,7 +5,7 @@ This C++ program calculates puff timing for bad grains using camera detection ti
 
 ## How It Works
 1. Reads flight times for 64 valves.
-2. Reads 12 bad grain records from bad_grains.txt.
+2. Reads 12 bad grain records from bad_grains.csv.
 3. Calculates the centre time by adding camera time and flight time.
 4. Sets the puff window 1000 microseconds before and after the centre.
 5. Merges overlapping puff windows for the same valve.
